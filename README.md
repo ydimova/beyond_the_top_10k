@@ -3,7 +3,7 @@
 This repository contains code and data used for our paper titled x.
 
 As part of our paper, we aim to release a publicly available artifact containing data on web tracking on millions of pages. 
-As we can not anonymize this dataset, we are instead including a sample of our data for the top 10k most popular CrUX pages. 
+As we can not anonymize this dataset, we are instead including a sample of our data from the top 10k most popular CrUX pages for December 2025. 
 
 We will make the full dataset available upon publication. 
 This full dataset includes a single table called 'tracking_requests' which includes 10,665,734,161 rows.
