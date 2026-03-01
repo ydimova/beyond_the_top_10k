@@ -1,6 +1,6 @@
-#  
+#  When Size Matters: A Longitudinal Analysis of Online Tracking Across the Web’s Long Tail
 
-This repository contains code and data used for our paper titled x.
+This repository contains code and data used for our paper titled When Size Matters: A Longitudinal Analysis of Online Tracking Across the Web’s Long Tail.
 
 As part of our paper, we aim to release a publicly available artifact containing data on web tracking on millions of pages. 
 As we can not anonymize this dataset, we are instead including a sample of our data from the top 10k most popular CrUX pages for December 2025. 
