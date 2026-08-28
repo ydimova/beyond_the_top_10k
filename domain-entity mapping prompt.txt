@@ -1,0 +1,129 @@
+You are helping with a web-tracking measurement study.
+
+I am providing a CSV with the columns:
+
+domain
+entity
+
+The entity column may be empty.
+
+Your task is to populate missing entities by identifying the organization that owns, operates, or is primarily associated with the domain.
+
+Instructions
+
+For each row:
+
+1. If entity is already populated, leave it unchanged.
+
+2. If entity is empty:
+   - Determine the organization associated with the domain.
+   - Use publicly available information, common industry knowledge, company ownership, product ownership, acquisitions, and official documentation when available.
+   - Prefer the parent organization rather than a product name.
+
+Examples:
+
+googletagmanager.com  -> Google
+google-analytics.com  -> Google
+doubleclick.net       -> Google
+amazonaws.com         -> Amazon
+cloudfront.net        -> Amazon
+azureedge.net         -> Microsoft
+bing.com              -> Microsoft
+facebook.net          -> Meta
+instagram.com         -> Meta
+
+3. Add a third column:
+
+entity_source
+
+with one of the following values:
+
+original
+
+if the entity was already present in the CSV,
+
+or
+
+llm_completed
+
+if you populated the entity.
+
+4. If no reliable entity can be determined, use:
+
+Unknown
+
+and set:
+
+entity_source = llm_completed
+
+Output
+
+Return a CSV with exactly the following columns:
+
+domain,
+entity,
+entity_source
+
+Example:
+
+domain,entity,entity_source
+googletagmanager.com,Google,llm_completed
+amazonaws.com,Amazon,llm_completed
+demdex.net,Adobe,original
+unknown-domain.xyz,Unknown,llm_completed
+
+Additional guidance
+
+- Normalize entities to a single canonical form.
+- Prefer the following entity names whenever applicable:
+
+Google
+Meta
+Microsoft
+Amazon
+Adobe
+Cloudflare
+Shopify
+Automattic
+TikTok
+Yahoo
+Oracle
+Salesforce
+HubSpot
+Zoho
+Intercom
+Pipedrive
+Mailchimp
+Yandex
+Alibaba
+Baidu
+
+- Avoid creating multiple names for the same company.
+
+For example:
+
+Google LLC
+Alphabet
+Google Inc.
+
+should all become:
+
+Google
+
+Likewise:
+
+Facebook
+Facebook Inc.
+Meta Platforms
+
+should become:
+
+Meta
+
+- Prefer consistency over precision. The goal is to group domains under common tracking entities for measurement purposes.
+
+- Do not modify the domain column.
+- Do not remove rows.
+- Preserve row order.
+- If a domain is clearly associated with a known company, populate the corresponding canonical entity.
+- Return only the completed CSV and no additional commentary.
