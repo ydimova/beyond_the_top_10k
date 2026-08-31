@@ -11,5 +11,7 @@ This table includes all tracking requests on millions of pages, with 4 snapshots
 
 Files included in this repository are: 
   - sample_10k_2026-03-01.json: this file contains the sample of tracking data from our dataset on the top 10k most popular pages
-  - automate_pipeline.zip: contains the code which we used for our analysis. The SQL queries which we ran in BigQuery in order to extract tracking requests from HTTPArchive data, based on four different blocklists. For details, we refer to the methodology section of our paper. Some information has been removed from the code for
+  - automate_pipeline: contains the code which we used for our analysis. The SQL queries which we ran in BigQuery in order to extract tracking requests from HTTPArchive data, based on four different blocklists. For details, we refer to the methodology section of our paper. Some information has been removed from the code for
     anonymization reasons, therefore the code cannot be executed as is.
+  - candidate_tracking_domains_long_tail.csv: Contains the results from our manual analysis of domains which are highly prevalent in the long tail (section 6.2)
+  - domains-entities-mapping.csv: Contains the mapping between domains and corresponding entities/organizations owning them, based on data from Disconnect and WhoTracksMe (section 6.3)
