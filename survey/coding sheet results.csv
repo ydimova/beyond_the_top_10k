@@ -1,0 +1,117 @@
+paper_id,title,list_use,large_scale,EL,EP,Disc,WTM,list,nb websites,sampling,interaction with page,inner pages visited,location specific,list purpose,benefit
+NDSS-007,HARPO: Learning to Subvert Online Behavioral Advertising,used,1,1,0,0,0,Alexa,1600,top-n,no,no,no,detect,full
+PETS-013,"My Cookie is a phoenix: detection, measurement, and lawfulness of cookie respawning with browser fingerprinting",used,1,0,0,1,0,Alexa,30k,top-n,no,no,no,evasion,full
+PETS-094,Inferring Tracker-Advertiser Relationships in the Online Advertising Ecosystem using Header Bidding,used,1,1,1,0,0,Alexa,1M,top-n,no,no,no,detect,full
+WWW-011,Investigating Advertisers’ Domain-changing Behaviors and Their Impacts on Ad-blocker Filter Lists,used,1,1,1,0,0,Tranco,50k,stratified,no,no,no,evasion,full
+WWW-016,Cookie Swap Party: Abusing First-Party Cookies for Web Tracking,used,1,1,1,1,0,Alexa,10k,top-n,no,no,no,evasion,full
+CCS-015,AdCPG: Classifying JavaScript Code Property Graphs with Explanations for Ad and Tracker Blocking,used,1,1,1,0,0,Tranco,10k,top-n,no,no,no,eval,full with extra data
+CCS-028,Read Between the Lines: Detecting Tracking JavaScript with Bytecode Classification,used,1,1,1,0,0,Tranco,50k,top-n,no,no,no,ground-truth,full with extra data
+IMC-016,TrackerSift: Untangling Mixed Tracking and Functional Web Resources,used,1,1,1,0,0,Tranco,100k,random,no,no,no,detect,full with extra data
+SP-005,WTAGRAPH: Web Tracking and Advertising Detection using Graph Neural Networks,used,1,1,1,0,0,Alexa,10k,top-n,no,no,no,ground-truth,full with extra data
+SP-011,ADGRAPH: A Graph-Based Approach to Ad and Tracker Blocking,used,1,1,1,0,0,Alexa,10k,top-n,no,no,no,ground-truth,full with extra data
+SP-022,Detecting Filter List Evasion With Event-Loop-Turn Granularity JavaScript Signatures,used,1,1,1,0,0,Alexa,100k,top-n,no,no,no,evasion,full with extra data
+WWW-018,"Et tu, Brute? Privacy Analysis of Government Websites and Mobile Apps",used,1,1,1,0,0,curated,150244,curated,no,no,yes,detect,none
+IMC-004,Thou Shalt Not Reject: Analyzing Accept-Or-Pay Cookie Banners on the Web,used,1,1,1,0,0,crux,280,curated,no,no,yes,evasion,none
+CCS-005,"SugarCoat: Programmatically Generating Privacy-Preserving, Web-Compatible Resource Replacements for Content Blocking",used,1,1,1,0,0,Alexa,10k,top-n,no,yes,no,eval,none
+CCS-006,Do Opt-Outs Really Opt Me Out?,used,1,0,0,1,1,curated,3319,curated,yes,yes,no,other,none
+CCS-016,CookieGraph: Understanding and Detecting First-Party Tracking Cookies,used,1,1,1,1,0,Tranco,20k,stratified,no,yes,no,ground-truth,none
+IMC-001,When Push Comes to Ads: Measuring the Rise of (Malicious) Push Advertising,used,1,1,0,0,0,curated,87622,curated,yes,yes,no,evasion,none
+IMC-007,Measuring UID Smuggling in the Wild,used,1,1,1,1,0,Tranco,10k,top-n,yes,yes,no,no,none
+IMC-018,Browsing without Third-Party Cookies: What Do You See?,used,1,1,0,0,0,Tranco,10k,top-n,yes,yes,no,detect,none
+IMC-023,Analyzing the (In)Accessibility of Online Advertisements,used,1,1,0,0,0,curated from Similarweb,90,top-n,yes,yes,no,detect,none
+IMC-032,CookieGuard: Characterizing and Isolating the First-Party Cookie Jar,used,1,1,1,0,0,Tranco,20k,top-n,yes,yes,no,detect,none
+NDSS-006,Duumviri: Detecting Trackers and Mixed Trackers with a Breakage Detector,used,1,1,1,0,0,Alexa,5k,stratified,no,no,no,ground-truth,none
+PETS-005,Who Knows I Like Jelly Beans? An Investigation Into Search Privacy,used,1,0,0,1,0,Tranco,1M,top-n,yes,yes,no,detect,none
+PETS-023,A Large-Scale Study of Cookie Banner Interaction Tools and Their Impact on Users’ Privacy,used,1,1,0,0,0,Tranco,30k,stratified,yes,yes,yes,measurement,none
+PETS-028,Setting the Bar Low: Are Websites Complying With the Minimum Requirements of the CCPA?,used,1,1,1,0,0,multiple,1M,top-n,no,no,yes,detect,none
+PETS-045,"Sheep’s clothing, wolfish impact: Automated detection and evaluation of problematic ‘allowed’ advertisements",used,1,1,0,0,0,curated,1500,curated,yes,yes,yes,detect,none
+PETS-063,Johnny Still Can’t Opt-out: Assessing the IAB CCPA Compliance Framework,used,1,1,1,0,0,Tranco,10k,top-n,no,yes,yes,detect,none
+PETS-072,Missed by Filter Lists: Detecting Unknown Third-Party Trackers with Invisible Pixels,used,1,1,1,1,0,Alexa,10k,top-n,no,yes,no,evasion,none
+PETS-079,FP-tracer: Fine-grained Browser Fingerprinting Detection via Taint-tracking and Entropy-based Thresholds,used,1,0,1,1,0,Tranco,100k,top-n,no,yes,no,eval,none
+PETS-080,Blocked or Broken? Automatically Detecting When Privacy Interventions Break Websites,used,1,1,1,0,0,curated,2570,curated,no,yes,no,ground-truth,none
+PETS-082,Comparing Large-Scale Privacy and Security Notifications,used,1,0,0,0,1,curated,30000000,curated,no,no,yes,detect,none
+PETS-087,Unmasking the Shadows: A Cross-Country Study of Online Tracking in Illegal Movie Streaming Services,used,1,1,1,1,0,curated,1M,curated,yes,yes,yes,measurement,none
+PETS-088,Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites,used,0,0,0,0,1,Tranco,100k,100k,no,yes,yes,detect,none
+SP-021,Do Cookie Banners Respect my Choice? Measuring Legal Compliance of Banners from IAB Europe’s Transparency and Consent Framework,used,1,0,0,1,0,tranco,1000 EU from tranco,curated,yes,no,yes,detect,none
+SP-024,Targeted and Troublesome: Tracking and Advertising on Children’s Websites,used,1,1,1,0,0,curated,2004,curated,yes,yes,yes,detect,none
+SP-031,"The State of the SameSite: Studying the Usage, Effectiveness, and Adequacy of SameSite Cookies",used,1,1,0,0,0,Alexa,500k,curated,yes,yes,no,detect,none
+USENIX-016,Purl: Safe and Effective Sanitization of Link Decoration,used,1,1,1,0,0,Tranco,20k,stratified,yes,yes,no,ground-truth,none
+USENIX-017,HyTrack: Resurrectable and Persistent Tracking Across Android Apps and the Web,used,1,0,1,0,0,multiple,500k,top-n,no,no,no,other,none
+USENIX-020,Websites’ Global Privacy Control Compliance at Scale and over Time,used,1,0,0,1,0,curated,11708,top-n,no,no,yes,detect,none
+USENIX-044,Khaleesi: Breaker of Advertising and Tracking Request Chains,used,1,1,1,0,0,Alexa,10k,top-n,yes,yes,no,ground-truth,none
+WWW-008,The Internet with Privacy Policies: Measuring The Web Upon Consent,used,1,0,1,0,1,Similarweb,12 277,top-n,yes,yes,yes,detect,none
+WWW-012,Net-track: Generic Web Tracking Detection Using Packet Metadata,used,1,1,1,0,0,Alexa,20k,top-n,no,no,no,ground-truth,none
+WWW-020,Towards Realistic and Reproducible Web Crawl Measurements,used,1,1,1,0,0,Tranco25k,25k,top-n,no,no,no,detect,none
+WWW-021,The Double Edged Sword: Identifying Authentication Pages and their Fingerprinting Behavior,used,1,1,1,0,0,Crux,100k,top-n,yes,yes,no,detect,none
+WWW-027,Measuring the Privacy vs. Compatibility Trade-off in Preventing Third-Party Stateful Tracking,used,1,1,0,0,0,Tranco,1k,top-n,no,yes,no,other,none
+WWW-030,Online Advertising in Ukraine and Russia During the 2022 Russian Invasion,used,1,1,0,0,0,curated,500,curated,no,no,yes,detect,none
+PETS-007,In-Depth Evaluation of Redirect Tracking and Link Usage,used,1,1,1,0,0,Alexa,50k,top-n,yes,yes,no,evasion,none
+PETS-032,Intractable Cookie Crumbs: Unveiling the Nexus of Stateful Banner Interaction and Tracking Cookies,used,1,1,1,0,0,Tranco,20k,top-n,yes,no,yes,detect,none
+PETS-070,OmniCrawl: Comprehensive Measurement of Web Tracking With Real Desktop and Mobile Browsers,used,1,1,1,0,0,Tranco,20k,stratified,no,no,yes,measurement,none
+SP-003,SINBAD: Saliency-informed detection of breakage caused by ad blocking,used,1,1,0,0,0,curated,170,curated,yes,yes,no,ground-truth,none
+SP-008,Journey to the Center of the Cookie Ecosystem: Unraveling Actors’ Roles and Relationships,used,1,1,0,1,1,Tranco,1M,top-n,no,yes,no,detect,none
+EXTRA-Ahmad,Apophanies or epiphanies,used,1,1,1,0,0,multiple,1000,1000,no,no,no,measurement,none
+PETS-039,Beyond the Request: Harnessing HTTP Response Headers for Cross-Browser Web Tracker Classification in an Imbalanced Setting,used,1,1,1,0,0,tranco,10000,top-n,no,no,no,ground-truth,partial
+IMC-040,Canvassing the Fingerprinters: Characterizing Canvas Fingerprinting Use Across the Web,used,1,1,1,1,0,Tranco,40,stratified,yes,no,no,evasion,partial
+PETS-014,Understanding Regional Filter Lists: Efficacy and Impact,used,1,1,0,0,0,Crux,10k,top-n,yes,yes,yes,regional,partial
+PETS-016,A Comparative Measurement Study of Web Tracking on Mobile and Desktop Environments,used,1,1,1,0,0,Alexa,23310,stratified,no,no,no,detect,partial
+PETS-035,The CNAME of the Game: Large-scale Analysis of DNS-based Tracking Evasion,used,1,1,1,0,1,httparchive,5506818,top-n,no,no,no,measurement,partial
+PETS-089,A Calculus of Tracking: Theory and Practice,used,1,1,1,1,0,Alexa,100k,top-n,no,no,no,evasion,partial
+PETS-097,Blocking JavaScript Without Breaking the Web: An Empirical Investigation,used,1,1,1,0,0,Tranco,100k,random,no,no,no,detect,partial
+USENIX-051,AutoFR: Automated Filter Rule Generation for Adblocking,used,1,1,0,0,0,Tranco,5k,top-n,no,no,no,eval,partial
+WWW-010,AdFlush: A Real-World Deployable Machine Learning Solution for Effective Advertisement and Web Tracker Prevention,used,1,1,1,0,0,Tranco,10k,top-n,no,no,no,ground-truth,partial
+WWW-029,Automatic Discovery of Emerging Browser Fingerprinting Techniques,used,1,0,0,1,0,Alexa,10k,top-n,no,no,no,eval,partial
+USENIX-037,WebGraph: Capturing Advertising and Tracking Information Flows for Robust Blocking,used,1,1,1,0,0,Alexa,10k,stratified,no,no,no,ground-truth,partial
+EXTRA-Sjosten,Filter List Generation for Underserved Regions,used,1,1,0,0,0,Alexa,10k,10k,no,no,yes,regional,partial
+CCS-021,Cart-ology: Intercepting Targeted Advertising via Ad Network Identity Entanglement,used,0,,,,,,,,,,,,
+CCS-022,Unbundle-Rewrite-Rebundle: Runtime Detection and Rewriting of Privacy-Harming Code in JavaScript Bundles,mentioned,,,,,,,,,,,,,
+IMC-003,From Voice to Ads: Auditing Commercial Smart Speakers for Targeted Advertising based on Voice Characteristics,mentioned,,,,,,,,,,,,,
+IMC-022,Not only E.T. Phones Home: Analysing the Native User Tracking of Mobile Browsers,mentioned,,,,,,,,,,,,,
+IMC-031,A First Look at Related Website Sets,mentioned,,,,,,,,,,,,,
+NDSS-010,FP-Fed: Privacy-Preserving Federated Detection of Browser Fingerprinting,mentioned,,,,,,,,,,,,,
+PETS-015,Managing Potentially Intrusive Practices in the Browser: A User-Centered Perspective,mentioned,,,,,,,,,,,,,
+PETS-017,"Opted Out, Yet Tracked: Are Regulations Enough to Protect Your Privacy?",mentioned,,,,,,,,,,,,,
+PETS-027,Usability and Enforceability of Global Privacy Control,mentioned,,,,,,,,,,,,,
+PETS-036,"Awareness, Adoption, and Misconceptions of Web Privacy Tools",mentioned,,,,,,,,,,,,,
+PETS-043,Tracker Installations Are Not Created Equal: Understanding Tracker Configuration of Form Data Collection,mentioned,,,,,,,,,,,,,
+PETS-069,FP-Radar: Longitudinal Measurement and Early Detection of Browser Fingerprinting,mentioned,,,,,,,,,,,,,
+PETS-073,Long-Term Observation on Browser Fingerprinting: Users’ Trackability and Perspective,mentioned,,,,,,,,,,,,,
+PETS-075,How Can and Would People Protect From Online Tracking?,mentioned,,,,,,,,,,,,,
+PETS-077,ML-CB: Machine Learning Canvas Block,mentioned,,,,,,,,,,,,,
+SP-027,Browsing Unicity: On the Limits of Anonymizing Web Tracking Data,mentioned,,,,,,,,,,,,,
+WWW-025,The Hitchhiker’s Guide to Facebook Web Tracking with Invisible Pixels and Click IDs,mentioned,,,,,,,,,,,,,
+PETS-024,"The Devil is in the Details: Detection, Measurement and Lawfulness of Server-Side Tracking on the Web",mentioned,,,,,,,,,,,,,
+PETS-054,No boundaries: data exfiltration by third parties embedded on web pages,mentioned,,,,,,,,,,,,,
+PETS-086,Johnny Can’t Revoke Consent Either: Measuring Compliance of Consent Revocation on the Web,mentioned,,,,,,,,,,,,,
+SP-029,Fingerprinting the Fingerprinters: Learning to Detect Browser Fingerprinting Behaviors,mentioned,,,,,,,,,,,,,
+CCS-019,The Big Brother’s New Playground: Unmasking the Illusion of Privacy in Web Metaverses from a Malicious User’s Perspective,not mentioned,,,,,,,,,,,,,
+CCS-029,Fill in the Blanks: Empirical Analysis of the Privacy Threats of Browser Form Autofill,not mentioned,,,,,,,,,,,,,
+CCS-031,The Cookie Hunter: Automated Black-box Auditing for Web Authentication and Authorization Flaws,not mentioned,,,,,,,,,,,,,
+IMC-021,Who Touched My Browser Fingerprint? A Large-scale Measurement Study and Classification of Fingerprint Dynamics,not mentioned,,,,,,,,,,,,,
+IMC-024,Tracking Internet Disruptions in Ukraine: Insights from Three Years of Active Full Block Scans,not mentioned,,,,,,,,,,,,,
+IMC-030,Scrapers Selectively Respect robots.txt Directives: Evidence From a Large-Scale Empirical Study,not mentioned,,,,,,,,,,,,,
+NDSS-001,Cascading Spy Sheets: Exploiting the Complexity of Modern CSS for Email and Browser Fingerprinting,not mentioned,,,,,,,,,,,,,
+NDSS-008,Fine-Grained Trackability in Protocol Executions,not mentioned,,,,,,,,,,,,,
+NDSS-014,FLOWPRINT: Semi-Supervised Mobile-App Fingerprinting on Encrypted Network Trafﬁc,not mentioned,,,,,,,,,,,,,
+PETS-021,DeepSE-WF: Unified Security Estimation for Website Fingerprinting Defenses,not mentioned,,,,,,,,,,,,,
+PETS-033,Rethinking Fingerprinting: An Assessment of Behavior-based Methods at Scale and Implications for Web Tracking,not mentioned,,,,,,,,,,,,,
+PETS-074,"‘Surprised, Shocked, Worried’: User Reactions to Facebook Data Collection from Third Parties",not mentioned,,,,,,,,,,,,,
+PETS-091,CanaryTrap: Detecting Data Misuse by Third-Party Apps on Online Social Networks,not mentioned,,,,,,,,,,,,,
+PETS-093,Understanding Privacy Norms through Web Forms,not mentioned,,,,,,,,,,,,,
+USENIX-004,Total Eclipse of the Heart – Disrupting the InterPlanetary File System,not mentioned,,,,,,,,,,,,,
+USENIX-021,AirTag-Facilitated Stalking Protection: Evaluating Unwanted Tracking Notifications and Tracker Locating Features,not mentioned,,,,,,,,,,,,,
+USENIX-029,Cached and Confused: Web Cache Deception in the Wild,not mentioned,,,,,,,,,,,,,
+PETS-004,"What Does It Mean to Be Creepy? Responses to Visualizations of Personal Browsing Activity, Online Tracking, and Targeted Ads",used,0,,,,,,,,,,,,
+USENIX-013,Unleash the Simulacrum: Shifting Browser Realities for Robust Extension-Fingerprinting Prevention,used,0,,,,,,,,,,,,
+IMC-005,Understanding the Privacy Risks of Popular Search Engine Advertising Systems,used,0,,,,,,,,,,,,
+IMC-010,What Factors Affect Targeting and Bids in Online Advertising? A Field Measurement Study,used,0,,,,,,,,,,,,
+IMC-026,Where in the World Are My Trackers? Mapping Web Tracking Flow Across Diverse Geographic Regions,used,0,,,,,,,,,,,,
+PETS-002,Client-side and Server-side Tracking on Meta: Effectiveness and Accuracy,used,0,,,,,,,,,,,,
+PETS-047,Website Data Transparency in the Browser,used,0,,,,,,,,,,,,
+PETS-048,NoMoATS: Towards Automatic Detection of Mobile Tracking,used,0,,,,,,,,,,,,
+PETS-050,Not Your Average App: A Large-scale Privacy Analysis of Android Browsers,used,0,,,,,,,,,,,,
+PETS-060,The TV is Smart and Full of Trackers: Measuring Smart TV Advertising and Tracking,used,0,,,,,,,,,,,,
+PETS-064,Unveiling Web Fingerprinting in the Wild Via Code Mining and Machine Learning,used,0,,,,,,,,,,,,
+PETS-081,Honesty is the Best Policy: On the Accuracy of Apple Privacy Labels Compared to Apps’ Privacy Policies,used,0,,,,,,,,,,,,
+USENIX-003,When Sally Met Trackers: Web Tracking From the Users’ Perspective,used,0,,,,,,,,,,,,
+USENIX-046,Double-Edged Shield: On the Fingerprintability of Customized Ad Blockers,used,0,,,,,,,,,,,,
