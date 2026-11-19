@@ -1,0 +1,201 @@
+segment,position,domain,pages in segment,prevalence (%),company,core business,tracking products,category,label
+long tail,1,sqspcdn.com,221684,1.787,Squarespace,website hosting,website analytics and marekting tools,Software with marketing,mixed-use
+long tail,2,trustindex.io,135993,1.096,"Trustindex Ltd. (Budapest, Hungary)",Trustindex review widget service with an analytics dashboard for widget performance and automatic review-request email campaigns,"Widget performance analytics on the admin dashboard, 'Detailed statistics', automatic review-request email campaigns (purchase emails forwarded from the website, Invite history), Offers ('Collect the clicks')",Software with marketing,mixed-use
+long tail,3,blogblog.com,66991,0.54,Google LLC,Blogging platform (user-published blogs on blogspot.com / custom domains),"Blogger built-in audience analytics ('where your audience is coming from'), Google Analytics and AdSense integration",Software with marketing,mixed-use
+long tail,4,tildaapi.com,34624,0.279,Tilda Publishing,"No-code website builder (sites, landing pages, online stores) with built-in analytics, CRM and email campaign builder","Built-in Website statistics (page views, sessions, unique visitors, leads, conversions, UTM tracking, event tracking), Tilda CRM, Email Campaign Builder",Software with marketing,mixed-use
+long tail,5,omnisendlink.com,31724,0.256,Omnisend,Email & SMS marketing automation for ecommerce,"Omnisend email/SMS/push campaigns, marketing automation, behavior-based segmentation, forms and popups, reports, conversion tracking",Software with marketing,mixed-use
+long tail,6,amspbs.com,31584,0.255,unclear,RTB,rtb,"Tracking, ads & analytics",tracker-centric
+long tail,7,loox.io,25606,0.206,Loox Online Ltd.,Product review collection and display widgets (visual reviews / social proof) for Shopify stores,Loox Referrals (referral marketing program with revenue tracking); review request emails/incentives,Software with marketing,mixed-use
+long tail,8,cafe24data.com,24149,0.195,Cafe24 Corp.,E-commerce / online-store building and hosting platform (Korea),"Cafe24 Analytics (visitor/session/cookie-based behaviour analytics, ad channel and attribution analysis, UTM analysis, purchase funnel analysis), Cafe24 Analytics API","Tracking, ads & analytics",tracker-centric
+long tail,9,jimstatic.com,24031,0.194,Jimdo GmbH,Website builder / online store / booking platform for small businesses,"Jimdo website statistics (visitor statistics), Google Ads connection, newsletter sign-ups, Jimdo Local listings/brand monitoring",Software with marketing,mixed-use
+long tail,10,jimdo.systems,20098,0.162,Jimdo GmbH,Website builder / online store / booking and invoicing platform for the self-employed,"Privacy-friendly website/visitor statistics, Google Search Console and Analytics integration, Google Ads and Meta connection, Brand Monitoring, Jimdo Local, newsletter sign-ups, customer database",Software with marketing,mixed-use
+long tail,11,sftcdn.net,18881,0.152,Softonic,App platform,none,User-content platforms,non-tracking
+long tail,12,reamaze.com,18410,0.148,Reamaze,CRM,user activity tracking,Software with marketing,mixed-use
+long tail,13,pximg.net,18323,0.148,pixiv Inc.,"user-content platform for sharing illustrations, manga and novels, plus creator services (BOOTH, pixivFANBOX, pixiv Comic)",pixiv Ads,User-content platforms,non-tracking
+long tail,14,smartsuppchat.com,18256,0.147,SmartSupp,Chatbot,visitor tracking,Software with marketing,mixed-use
+long tail,15,itch.zone,18006,0.145,itch.io,Games platform,none,User-content platforms,non-tracking
+long tail,16,hatena.com,17981,0.145,Hatena,blogging platform,none,User-content platforms,non-tracking
+long tail,17,panxo.ai,17621,0.142,Panxo,AI advertising,"advertising, profiling, analytics","Tracking, ads & analytics",tracker-centric
+long tail,18,panxo-sys.com,17620,0.142,Panxo,AI advertising,setting cookies and tracking,"Tracking, ads & analytics",tracker-centric
+long tail,19,jscache.com,17540,0.141,Tripadvisor,CRM,used to set advertising cookies,Software with marketing,mixed-use
+long tail,20,jivo.ru,16827,0.136,Jivo,CRM,marketing,Software with marketing,mixed-use
+long tail,21,rdstation.com.br,16597,0.134,RD Station (formerly Resultados Digitais; part of TOTVS),"Marketing automation, CRM and customer-service SaaS for Brazilian businesses","RD Marketing (marketing automation, email marketing, landing pages, Lead Tracking, Lead Scoring, conversion attribution analysis), RD Station Ecommerce marketing",Software with marketing,mixed-use
+long tail,22,mlcdn.com,16197,0.131,MailerLite,"Email marketing platform (campaigns, automations, signup forms, landing pages, websites)","MailerLite email marketing, marketing automation, signup forms/pop-ups, landing pages, campaign reporting (link clicks, geolocation, signup sources, ecommerce revenue)",Software with marketing,mixed-use
+long tail,23,smartsupp.com,15955,0.129,SmartSupp,Chatbot,visitor tracking,Software with marketing,mixed-use
+long tail,24,smartsuppcdn.com,15737,0.127,SmartSupp,Chatbot,visitor tracking,Software with marketing,mixed-use
+long tail,25,getbutton.io,15123,0.122,GetButton,Chatting/CRM,none,Website features,non-tracking
+long tail,26,zohopublic.com,15114,0.122,Zoho,Surveys/CRM,analytics,Software with marketing,mixed-use
+long tail,27,bcbits.com,13823,0.111,Bandcamp,Music platform,none,User-content platforms,non-tracking
+long tail,28,bandcamp.com,13716,0.111,Bandcamp Ventures LLC (Bandcamp; owned by Songtradr since 2023),Artist-run music and merch store / music community where artists upload and sell their own music,"Bandcamp artist statistics (real-time stats incl. referrers and embed locations), Bandcamp Pro advanced analytics and Google Analytics integration, targeted fan messaging",Software with marketing,mixed-use
+long tail,29,pop-convert.com,13191,0.106,Cartkit LLC,"Email-capture popups, smart bars and exit-intent campaigns for e-commerce stores","Pop Convert (email capture popups, smart targeting, exit intent, real-time conversion/revenue analytics)",Software with marketing,mixed-use
+long tail,30,xserver.jp,11957,0.096,Xserver,Hosting,none,Hosting and CDN,non-tracking
+long tail,31,hatenablog.com,11760,0.095,Hatena,blogging platform,none,User-content platforms,non-tracking
+long tail,32,spotapps.co,11574,0.093,"SpotHopper, Inc.","All-in-one (AI) marketing platform for restaurants: websites, social media, email marketing, reviews, SEO, events/catering leads","SpotHopper marketing platform (social media marketing, email marketing, AI promotions, Google review/listing management)",Software with marketing,mixed-use
+long tail,33,aplo-evnt.com,11427,0.092,Apollo.io (ZenLeads Inc.),"B2B sales intelligence and engagement platform (contact database, prospecting, outreach, AI GTM agents)","Website Visitors (visitor/account identification tracking script), buying-intent signals, email outreach/sequences",Software with marketing,mixed-use
+long tail,34,powrcdn.com,11086,0.089,POWR,CRM,"leads collection, improve conversions",Software with marketing,mixed-use
+long tail,35,spothopperapp.com,11057,0.089,"SpotHopper, Inc.",All-in-one AI marketing platform and website builder for independent restaurants,"SpotHopper marketing platform (email and text blasts, targeted promotions, social media posting, revenue attribution / visit tracking dashboard)",Software with marketing,mixed-use
+long tail,36,rechargecdn.com,10693,0.086,Recharge (Recharge Payments),"Subscription commerce platform for Shopify/e-commerce stores (recurring payments, customer portal, bundles, upsells, loyalty/referrals, SMS)","Loyalty – Referrals (word-of-mouth marketing, referral email campaigns, lead capture with automated reminders), Loyalty – Rewards, Concierge SMS, Upsell & Cross-sell, subscription Analytics",Software with marketing,mixed-use
+long tail,37,fontplus.jp,10605,0.085,FontPlus,Font,none,Website features,non-tracking
+long tail,38,warkheels.com,10073,0.081,Unclear,"Unclear (no content, no resolvable host, no web footprint)",none,Unclear,non-tracking
+long tail,39,ssmas.com,9876,0.08,SS,Ads,profiling and advertising,"Tracking, ads & analytics",tracker-centric
+long tail,40,utdstc.com,9858,0.079,UptoDown,Games platform,none,User-content platforms,non-tracking
+long tail,41,synctrack.io,9710,0.078,"Synctrack (XIPAT Flexible Solutions / Omega, Hanoi, Vietnam)","Post-purchase e-commerce apps for Shopify merchants (delivery estimates, order tracking, payment tracking sync, returns)","Order Tracking upsell/product-recommendation blocks and analytics dashboard, EDD widget impression/visit stats and urgency countdowns; sister developer Omega offers an OpenAI ChatGPT Ads Pixel app",Software with marketing,mixed-use
+long tail,42,automizely.com,9655,0.078,Aftership,Delivery,email marketing,Software with marketing,mixed-use
+long tail,43,complyauto.com,9628,0.078,Complyauto,compliance,none,Website features,non-tracking
+long tail,44,apptegy.net,9559,0.077,Apptegy,"All-in-one communications, website builder/CMS and branding platform for K-12 school districts","Newsletter Builder (audience segmentation, open rate / click-through / link engagement analytics); Google Analytics integration for school websites",Software with marketing,mixed-use
+long tail,45,dondy.net,9530,0.077,Dondy,CRM,marketing,Software with marketing,mixed-use
+long tail,46,jsdeliver.cloud,9484,0.076,unclear,,malicious domain,Other,non-tracking
+long tail,47,lightwidget.com,9450,0.076,LightWidget,Widgets,none,Website features,non-tracking
+long tail,48,ksrndkehqnwntyxlhgto.com,9431,0.076,unclear,unclear,tracking,"Tracking, ads & analytics",tracker-centric
+long tail,49,icomoon.io,9300,0.075,Icomoon,Icons,none,Website features,non-tracking
+long tail,50,mywebsite-editor.com,9162,0.074,Ionos,Hosting,Marketing tools,Software with marketing,mixed-use
+long tail,51,mcusercontent.com,8745,0.07,Intuit Mailchimp (Intuit Inc.),Email marketing and marketing automation platform,"email marketing, marketing automations, marketing analytics & reporting, advertising tools",Software with marketing,mixed-use
+long tail,52,ecomposer.app,8691,0.07,Ecomposer,Website building,analytics,Software with marketing,mixed-use
+long tail,53,fanbox.cc,8644,0.07,Fanbox,Platform,none,User-content platforms,non-tracking
+long tail,54,staq-cdn.com,8444,0.068,DEVSQUAT SOLUTIONS (Staqlab),"Shopify apps for merchants: back-in-stock/price-drop email and SMS marketing, affiliate/referral marketing, appointment booking","Kbite/CartBite (back-in-stock, price-drop and abandoned-cart email/SMS marketing, mailing-list sync, demand analytics), Affiliate Marketing ReferrLy/Affiliatery (affiliate & referral program with referral-link and coupon sales tracking)",Software with marketing,mixed-use
+long tail,55,jotfor.ms,8055,0.065,Jotform Inc.,"Online form builder (forms, surveys, payments, workflows) embedded in customers' websites","Form Analytics (traffic / user-behaviour analytics), UTM Tracking, Google Analytics Form Tracking, Facebook Pixel submission tracking, email-marketing and CRM integrations",Software with marketing,mixed-use
+long tail,56,vitals.app,7936,0.064,Vitals,CRM,analytics,Software with marketing,mixed-use
+long tail,57,otstatic.com,7845,0.063,"OpenTable, Inc.","Online restaurant reservation platform and restaurant management software (booking, guest CRM, marketing)","Guest relationship management: automated email campaigns, audience segmentation by diner behavior, ROI tracking of email campaigns, guest profiles/reports; 'Market your restaurant' solutions",Software with marketing,mixed-use
+long tail,58,cookiehub.eu,7459,0.06,CookieHub ehf.,"Cookie consent management platform (consent banners, cookie scanning, privacy compliance)","Consent analytics: 'in-depth analytics' on user behaviour, consent drop-off monitoring, consent-behaviour reports",Software with marketing,mixed-use
+long tail,59,dcsaascdn.net,7370,0.059,Shoper,Website building,advertising,Software with marketing,mixed-use
+long tail,60,jit.si,7247,0.058,Jitsi,Video calls,none,Website features,non-tracking
+long tail,61,ccm19.de,7213,0.058,CCM19,compliance,none,Unclear,non-tracking
+long tail,62,youtu.be,7191,0.058,Youtube,video platform,none,User-content platforms,non-tracking
+long tail,63,reputon.com,7169,0.058,Reputon,Shopify apps that import and display third-party reviews as on-site widgets and collect reviews via post-purchase emails,Review-request email campaigns with open/click/conversion tracking,Software with marketing,mixed-use
+long tail,64,docaccess.com,7147,0.058,DocAccess,document management,none,Website features,non-tracking
+long tail,65,mysimplestore.com,7091,0.057,GoDaddy,"domains, hosting and website builder / online store (Websites + Marketing)","Websites + Marketing email marketing (campaign reports, click maps), site-visitor statistics dashboard, Google Analytics integration",Software with marketing,mixed-use
+long tail,66,alphwidget.com,7065,0.057,Saladlab Inc. (주식회사 샐러드랩),"E-commerce add-on suite for Cafe24/imweb shops: reviews (AlphaReview), product recommendation/upsell (AlphaUpsell), CRM marketing and on-site popups (AlphaPush)","AlphaPush (CRM marketing, automated personalised messages, on-site popups), AlphaUpsell (AI product recommendation)",Software with marketing,mixed-use
+long tail,67,knck.io,6759,0.054,Knock CRM (Knock Rentals; a RealPage company),"Multifamily leasing CRM and front-office platform (scheduling, messaging, marketing attribution, campaigns)","Knock CRM marketing attribution (source attribution data, automated campaigns), Knock Insights / Advanced Analytics",Software with marketing,mixed-use
+long tail,68,polyfill-fastly.net,6750,0.054,Fastly,fonts?,none,Website features,non-tracking
+long tail,69,salla.network,6653,0.054,Salla,CDN,none,Hosting and CDN,non-tracking
+long tail,70,knockrentals.com,6539,0.053,Knock,CRM,marketing,Software with marketing,mixed-use
+long tail,71,cafe24cos.com,6444,0.052,Cafe24,ecommerce,marketing,Software with marketing,mixed-use
+long tail,72,u-komi.com,6342,0.051,Ukomi,CRM,analytics,Software with marketing,mixed-use
+long tail,73,teamtailor-cdn.com,6265,0.05,Teamtailor,hiring platform,analytics,Software with marketing,mixed-use
+long tail,74,shoplineimg.com,6239,0.05,Shopline,CRM,analytics,Software with marketing,mixed-use
+long tail,75,evo.run,6158,0.05,"EVO (EVO.company, Ukraine; operator of Prom.ua)","E-commerce marketplaces (Prom.ua, Bigl, Shafa, Satu, Kabanchik) incl. a hosted online-store/website builder for sellers","Prom online-store 'advertising modules' (connect analytics, run ads in Google, Meta, TikTok), ProSale product promotion",Software with marketing,mixed-use
+long tail,76,callibri.ru,6092,0.049,Callibri,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+long tail,77,pagepulse.info,5982,0.048,Ionos,hosting and website building,marketing and analytics,Software with marketing,mixed-use
+long tail,78,imimg.com,5976,0.048,Indiamart,webshop,none,Other,non-tracking
+long tail,79,umami.dev,5920,0.048,Umami,analytics,Privacy-focused?,"Tracking, ads & analytics",tracker-centric
+long tail,80,entrata.com,5838,0.047,"Entrata, Inc.","Property management software (leasing, payments, accounting, resident experience) for multifamily/student/affordable housing","Digital Marketing Bundle (paid ads, SEO, UTM/lead-source tracking, reporting), LeadManager CRM (call tracking, lead-source analytics, Audience Builder), ProspectPortal marketing websites",Software with marketing,mixed-use
+long tail,81,meb.k12.tr,5815,0.047,"T.C. Millî Eğitim Bakanlığı (Ministry of National Education, Republic of Türkiye)",Government ministry; central website CMS/hosting and e-mail for public schools,none,Website features,non-tracking
+long tail,82,shareaholic.net,5800,0.047,Shareaholic,analytics,marketing,"Tracking, ads & analytics",tracker-centric
+long tail,83,tildaapi.one,5741,0.046,Tilda Publishing,"Website builder (landing pages, online stores) with built-in statistics, CRM and email campaign builder","Built-in Website statistics (page views, sessions, unique visitors, events, UTM parameters), Tilda CRM, Email Campaign Builder",Software with marketing,mixed-use
+long tail,84,multiscreenstore.com,5659,0.046,Ecwid by Lightspeed (white-label store used on Duda-built sites),E-commerce shopping cart / online store widget embeddable in websites,"Ecwid marketing automation (email campaigns, abandoned-cart emails, ads), built-in ecommerce reports; Duda eCommerce Email Marketing and Automated Store Emails",Software with marketing,mixed-use
+long tail,85,square.site,5657,0.046,Squareup,webshop platform,marekting,Software with marketing,mixed-use
+long tail,86,guidestar.org,5598,0.045,Candid,nonprofit platform,none,Website features,non-tracking
+long tail,87,openshareweb.com,5574,0.045,Shareaholic,analytics,marketing,"Tracking, ads & analytics",tracker-centric
+long tail,88,linearicons.com,5550,0.045,Linearicons,icons,none,Website features,non-tracking
+long tail,89,dlron.us,5438,0.044,DealerOn,website building,marekting and analytics,Software with marketing,mixed-use
+long tail,90,dealeron.com,5434,0.044,DealerOn,website building,marekting and analytics,Software with marketing,mixed-use
+long tail,91,scriptwrapper.com,5429,0.044,Mediavine,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+long tail,92,skysound7.com,5427,0.044,Skysound,Music platform,none,User-content platforms,non-tracking
+long tail,93,showit.co,5424,0.044,Showit,website building,none,Website features,non-tracking
+long tail,94,filesafe.space,5373,0.043,Highlevel,CRM,marketing,Software with marketing,mixed-use
+long tail,95,hatenablog-parts.com,5362,0.043,Hatena,blogging platform,none,User-content platforms,non-tracking
+long tail,96,fareharbor.engineering,5350,0.043,FareHarbor (FareHarbor B.V.),"Online booking and business-management software for tours, activities, rentals and attractions","FareHarbor Sites (built-in reporting that tracks visitor behavior and conversion rates, SEO, tracking integrations), customer reporting for marketing strategies",Software with marketing,mixed-use
+long tail,97,npmcdn.com,5324,0.043,Unpkg,CDN,none,Hosting and CDN,non-tracking
+long tail,98,dosignals.com,5296,0.043,unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+long tail,99,startquestion.com,5219,0.042,StartQuestion,CRM,marketing,Software with marketing,mixed-use
+long tail,100,fera.ai,5197,0.042,Fera (WSC 8031 OpCo 1 LLC d/b/a Fera),Product and store review widgets plus review collection for online shops,"Review Analytics, automatic email + SMS review-request campaigns",Software with marketing,mixed-use
+popular,1,tracookiepixel.xyz,3855,5.944,Unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,2,sectigo.com,1644,2.535,Sectigo Limited,"Certificate Authority: SSL/TLS, signing and eIDAS certificates plus certificate lifecycle management (CLM); resold web-security add-ons (SiteLock, CodeGuard backup, HackerGuardian PCI scanning)",none,Hosting & CDN,non-tracking
+popular,3,driftpixel.live,1510,2.328,DriftPixel,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,4,usertrust.com,1123,1.732,Sectigo,Certificate authority (TLS/code-signing certificates) and certificate lifecycle management,none,Hosting & CDN,non-tracking
+popular,5,slim02.jp,1010,1.557,SoftBank Corp.,Mobile telecom operator; the domain itself is an ad-targeting/retargeting data endpoint,"SoftBank targeting ads (ad tags issued by SoftBank, ad identifier, ad database); SoftBank-device IP data for Yahoo! Ads site retargeting",Unclear,non-tracking
+popular,6,delivrdsp.ai,512,0.79,Delivr,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,7,mobilefuse.com,502,0.774,MobileFuse,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,8,rbstsystems.live,320,0.493,"RobustApps (Robust Applications Ltd, Israel)",Programmatic advertising / publisher ad monetization (SSP-like ad exchange and managed media buying),"RobustApps Exchange (programmatic ad exchange / real-time bidding), RobustApps Partner Stats (publisher reporting), managed programmatic campaigns for advertisers","Tracking, ads & analytics",tracker-centric
+popular,9,gcprivacy.id,319,0.492,Growthcode,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,10,gcprivacy.net,318,0.49,Growthcode,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,11,rtb-oveeo.com,282,0.435,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,12,adtarget.biz,263,0.406,Adtarget,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,13,clearnview.com,235,0.362,Unclear,malicious,none,Other,non-tracking
+popular,14,adspector.io,219,0.338,Adspector,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,15,optimise.net,208,0.321,Freestar,Programmatic advertising / header-bidding monetization partner for publishers,"Fully Managed Monetization, Flex Header Bidding Technology, Identity Solutions, Ad Block Recovery, Unified Revenue Analytics","Tracking, ads & analytics",tracker-centric
+popular,16,stbid.ru,189,0.291,Unclear,technical,none,Unclear,non-tracking
+popular,17,voisetech.com,179,0.276,Voisetech,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,18,bidderstack.com,173,0.267,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,19,bringads.ru,173,0.267,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,20,linkssp.ru,170,0.262,Link,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,21,aucdn.net,164,0.253,Unclear,"Unidentified; appears to be one of several rotating, region-named CDN hostnames (afcdn/aucdn/bkcdn/bxcdn/seacdn.net) with random 8-character subdomains, seen on adult/JAV/manga/piracy sites",none identified,Unclear,non-tracking
+popular,22,imgvc.com,160,0.247,"ValueCommerce Co., Ltd. (バリューコマース株式会社, Tokyo)",Japanese affiliate (performance-based) advertising network; also travel-tech (hotel booking engine/PMS) and influencer/EC services,"ValueCommerce Affiliate (affiliate network with tracking technology), monicam, CastBook, Buzzma! (influencer marketing), Value Point Club (cashback)","Tracking, ads & analytics",tracker-centric
+popular,23,powl.io,160,0.247,Stamped,CRM,marketing,Software with marketing,mixed-use
+popular,24,ocmthood.com,152,0.234,Unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,25,useamp.com,150,0.231,Lifetimely,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,26,serving-sys.ru,148,0.228,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,27,ussp.io,148,0.228,umg USSP,ssp,advertising,"Tracking, ads & analytics",tracker-centric
+popular,28,onetarget.ru,142,0.219,OneTarget,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,29,gonet-ads.com,128,0.197,GoNET,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,30,opendsp.ru,128,0.197,OpenDSP,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,31,adspend.space,125,0.193,AdSpend,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,32,ssl.com,125,0.193,SSL.com,Publicly trusted certificate authority / PKI and signing services,none,Hosting & CDN,non-tracking
+popular,33,dynotech.io,119,0.183,Dynotech,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+popular,34,sspnet.tech,117,0.18,Unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,35,authorizedvault.com,110,0.17,Google,privacy sandbox,tracking browser behavior,"Tracking, ads & analytics",tracker-centric
+popular,36,gorgias-convert.com,110,0.17,Gorgias,AI customer-experience / helpdesk and chat platform for e-commerce (Shopify) brands,"Gorgias Convert (onsite campaigns with behavioural triggers, exit-intent detection, UTM click tracking, revenue attribution, Convert statistics), revenue attribution reporting",Software with marketing,mixed-use
+popular,37,ad-plus.com.tr,109,0.168,AdDSP,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,38,tvspix.com,109,0.168,Unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,39,ohmy.bid,107,0.165,OhmyBid,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,40,cadent.com,106,0.163,Cadent,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,41,lotus-dsp.ru,106,0.163,Lotus DSP,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,42,pinklion.io,106,0.163,PinkLion Digital,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,43,upscale.digital,106,0.163,Upscale Digital,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,44,appmate.io,105,0.162,Swish,website features,marekting,Software with marketing,mixed-use
+popular,45,targetrtb.com,104,0.16,Unclear,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,46,gravitec.media,103,0.159,Gravitec,notifications,analytics,Software with marketing,mixed-use
+popular,47,trackier.com,103,0.159,Trackier,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+popular,48,luigisbox.tech,99,0.153,Luigi's box,?,analytics,Software with marketing,mixed-use
+popular,49,digital-services.solutions,97,0.15,Digital services solutions,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,50,pubeasy.io,97,0.15,Pubeasy,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,51,grxchange.gr,96,0.148,GRXchange,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,52,mpartner.digital,96,0.148,Mpartner,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+popular,53,myweb3id.io,96,0.148,MW3ID,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,54,rtbwave.com,96,0.148,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,55,worldshopping.jp,96,0.148,WorldShopping,webshop,none,Website features,non-tracking
+popular,56,smartcallback.ru,95,0.146,"Smartis (ООО ""СМАРТИС"")",Website callback widget with visitor-behaviour targeting and ad-channel analytics; parent Smartis sells end-to-end marketing analytics,"SmartCallBack visitor-behaviour analysis, built-in analytics and A/B testing, ad-channel optimisation; Smartis end-to-end marketing analytics (сквозная аналитика)",Software with marketing,mixed-use
+popular,57,cbx-rtb.com,93,0.143,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,58,b7510.com,91,0.14,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,59,consentmo.com,89,0.137,Consentmo,Cookie consent banner / CMP and privacy & accessibility compliance app for Shopify merchants,"Consent-rate analytics (acceptance/rejection rates per cookie category), banner insights statistics",Software with marketing,mixed-use
+popular,60,getpublica.com,89,0.137,Publica,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,61,nit.ro,89,0.137,"Nitro (NitroPay), by Overwolf","Ad monetization platform for (mainly gaming) publishers: display ads, video ads, ad-block recovery","Nitro Display Ads, Nitro Video Player (instream/outstream video ads), Ad-Block Recovery, publisher revenue reporting","Tracking, ads & analytics",tracker-centric
+popular,62,blockboardtech.com,86,0.133,BlackBoard,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,63,channel.io,85,0.131,Channel Corp.,AI customer-messaging / live chat platform with CRM marketing,"Channel Talk Marketing (CRM marketing: segments, onsite/offsite campaigns, email/SMS/KakaoTalk messages, campaign statistics), Live Chat Reports, Kakao Ads",Software with marketing,mixed-use
+popular,64,craigslist.org,85,0.131,Craigslist,platform,none,User-content platforms,non-tracking
+popular,65,nitrocnct.com,84,0.13,NitroPay,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,66,rtbscale.com,84,0.13,Opera,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,67,tapcart.com,82,0.126,Tapcart Inc.,"No-code mobile shopping apps for Shopify merchants, plus app marketing and analytics","Marketing Suite (push notifications, in-app pop-overs, segmentation, A/B testing, personalization), Tapcart AI / App Agent (behavior-based personalization and campaigns), Insights / Insights Pro (app analytics: customer journey, conversion funnel, retention, push performance)",Software with marketing,mixed-use
+popular,68,kntxy.com,81,0.125,Kuantyx,tracking,tracking,"Tracking, ads & analytics",tracker-centric
+popular,69,newshinyd.com,81,0.125,Unclear,malicious,,Other,non-tracking
+popular,70,gorgias.help,79,0.122,Gorgias,"Ecommerce customer-support/conversational-commerce platform (helpdesk, AI agent, chat, help center, voice, SMS) for Shopify brands","Gorgias Convert (chat/onsite campaigns targeted on visitor behaviour), revenue attribution reporting, Help Center Google Analytics integration",Software with marketing,mixed-use
+popular,71,adsp.io,77,0.119,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,72,adtech.ink,77,0.119,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,73,pxltag.com,77,0.119,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,74,adiam.tech,74,0.114,Adiam,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,75,adipolo.live,74,0.114,Adipolo Ltd. (affiliate Greeter Holdings),"Programmatic ad monetization platform / SSP and open exchange for websites, apps and CTV","Adipolo Open Exchange / programmatic display & video ads, hybrid header bidding (Prebid adapter), CTV/DOOH and app monetization","Tracking, ads & analytics",tracker-centric
+popular,76,506.io,73,0.113,506,webshop widgets,none,Website features,non-tracking
+popular,77,exco-pb.com,73,0.113,Exco,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,78,lmadps.jp,73,0.113,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,79,otpless.com,73,0.113,OPTless,security,none,Website features,non-tracking
+popular,80,tapc.art,70,0.108,Tapcart Inc.,"No-code native mobile app builder for Shopify stores, with a built-in marketing suite","Tapcart marketing suite (push notifications, automated behaviour-triggered push, segment builder, pop-ups, A/B testing), Capture Kit (app-install banner/QR marketing tool on merchants' websites), Tapcart analytics (customer journey, acquisition, retention analytics), Tapcart AI App Agent",Software with marketing,mixed-use
+popular,81,lencr.org,69,0.106,"Let's Encrypt (Internet Security Research Group, ISRG)","free, automated, open nonprofit Certificate Authority",none,Hosting & CDN,non-tracking
+popular,82,chapturist.com,67,0.103,Stripchat,Adult live-streamed webcam platform / social network where performers broadcast,StripCash (Stripchat affiliate program),User-content platforms,non-tracking
+popular,83,doppiocdn.net,67,0.103,Unclear,CDN,none,Hosting and CDN,non-tracking
+popular,84,hostave3.net,65,0.1,Unclear,unclear,none,Unclear,non-tracking
+popular,85,singsw.com,65,0.1,Unclear,malicious,,Other,non-tracking
+popular,86,oneadtag.com,63,0.097,Unclear,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,87,hinet.net,62,0.096,Hinet,hosting,none,Hosting and CDN,non-tracking
+popular,88,strpssts-ana.com,62,0.096,Stripchat,CDN,"none, used for CDN",Hosting and CDN,non-tracking
+popular,89,flashscore.ninja,61,0.094,Livesport s.r.o.,"Live sports scores, results and sports news (Flashscore website and apps)",none,User-content platforms,non-tracking
+popular,90,jixie.media,61,0.094,"Jixie Pte Ltd (acquired by Accenture / Accenture Song, Dec 2023)","Ad-tech / media-tech: publisher ad monetisation (header bidding, direct ads, performance marketing), advertiser buying, user-data hub and identity","Header-Bidding solution, Direct advertising, Performance marketing, Jixie DataHub (event collection, identity synchronisation), Jixie ID, outstream video ad renderer","Tracking, ads & analytics",tracker-centric
+popular,91,coremedia.cloud,60,0.093,Coremedia,marketing,marketing,"Tracking, ads & analytics",tracker-centric
+popular,92,wigzo.com,60,0.093,Shiprocket,shipping,marketing,Software with marketing,mixed-use
+popular,93,fsdatacentre.com,59,0.091,Livesport s.r.o.,"live sports scores, results and sports news (Flashscore website and apps)",none,User-content platforms,non-tracking
+popular,94,locize.io,58,0.089,"inweso GmbH (inweso Ltd liab. Co.), Switzerland",Localization and translation management platform (TMS) that delivers translations to websites/apps via CDN/API; built by the creators of i18next,none,Website features,non-tracking
+popular,95,omni-dex.io,58,0.089,Omnidex,advertising,advertising,"Tracking, ads & analytics",tracker-centric
+popular,96,kombinat.digital,57,0.088,Kombinat,webshop,marketing,Software with marketing,mixed-use
+popular,97,oxiapps.com,57,0.088,Oxi Apps,"Shopify app providing social/OTP customer login, wishlist and persistent cart for online stores","'Analytics and reports', visitor email and demographic data collected through social login",Software with marketing,mixed-use
+popular,98,openweathermap.org,55,0.085,Open Weather,weather widget,none,Website features,non-tracking
+popular,99,gpmdata.ru,54,0.083,ООО «ГПМ Дата» (Gazprom-Media Holding); domain now redirects to ООО «Оператор Газпром ИД» (Gazprom ID),Audience big data for ad targeting and campaign analytics (DMP/CDP with ad activation and an ecosystem ad network),"GPM Data audience segments and ad targeting (incl. DOOH targeting), DataNova (segmentation, customer-journey analytics, ad activation of data, ecosystem ad network)","Tracking, ads & analytics",tracker-centric
+popular,100,oct8ne.com,54,0.083,Oct8ne,CRM,marketing,Software with marketing,mixed-use
