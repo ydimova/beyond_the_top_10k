@@ -1,1 +1,21 @@
-.git
+# Credentials: the reviewer key is shared on HotCRP only, never in the repository
+key.json
+*key*.json
+*.pem
+application_default_credentials.json
+.env
+
+# Data created by download.py (regenerated from the public dataset)
+downloads/
+*.tmp
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store

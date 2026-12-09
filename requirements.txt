@@ -1,0 +1,4 @@
+# tested with Python 3.12.3 on Ubuntu 24.04
+google-cloud-bigquery==3.38.0
+pyarrow==22.0.0
+numpy==2.3.3
