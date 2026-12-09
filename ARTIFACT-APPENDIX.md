@@ -60,7 +60,7 @@ We ran the experiments on a machine with 16 CPU cores and 32 GB of RAM running U
 
 ### Accessibility
 
-- Code, coding sheets, and blocklists: <repository URL, e.g., https://github.com/<user>/beyond_the_top_10k/tree/main>
+- Code, coding sheets, and blocklists: [https://github.com/ydimova/beyond_the_top_10k](https://github.com/ydimova/beyond_the_top_10k)
 - Dataset: the public BigQuery dataset `bamboo-chariot-267911.tracking_atlas_public`, accessible with any Google account (see [Accessing the Dataset](#accessing-the-dataset)).
 
 ### Accessing the Dataset
@@ -123,7 +123,7 @@ The artifact can be run with Docker (recommended) or in a Python virtual environ
 **With Docker (recommended).** Clone the repository and build the image:
 
 ```bash
-git clone <repository URL>
+git clone https://github.com/ydimova/beyond_the_top_10k
 cd beyond_the_top_10k
 docker build -t beyond-the-top-10k .
 ```
@@ -140,7 +140,7 @@ The image contains no credentials. All commands of the artifact are run in the c
 **Without Docker.** Install the Python packages in a virtual environment and set the credentials:
 
 ```bash
-git clone <repository URL>
+git clone https://github.com/ydimova/beyond_the_top_10k
 cd beyond_the_top_10k
 python3 -m venv .venv
 source .venv/bin/activate
