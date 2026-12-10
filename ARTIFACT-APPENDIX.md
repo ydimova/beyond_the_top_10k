@@ -120,7 +120,7 @@ The artifact can be run with Docker (recommended) or in a Python virtual environ
 
 **Credentials.** Artifact reviewers use the service-account key provided on HotCRP, which belongs to our project `tracking-atlas-review`; queries are billed to us and limited to 3 TiB per day. Save the key as `key.json` in the root of the repository (it is excluded from git and from the Docker image).
 
-**With Docker (recommended).** Clone the repository and build the image:
+**With Docker** Clone the repository and build the image:
 
 ```bash
 git clone https://github.com/ydimova/beyond_the_top_10k
@@ -137,7 +137,7 @@ The image contains no credentials. All commands of the artifact are run in the c
 
 `./docker.sh` without a command opens a shell in the container. The commands below are given with `./docker.sh`; without Docker, run them without this prefix in the activated virtual environment.
 
-**Without Docker.** Install the Python packages in a virtual environment and set the credentials:
+**Without Docker** Install the Python packages in a virtual environment and set the credentials:
 
 ```bash
 git clone https://github.com/ydimova/beyond_the_top_10k
@@ -175,7 +175,7 @@ If a check fails, the script names the cause, e.g., a missing key file (`GOOGLE_
 
 #### Main Result 1: Tracking is more intense on popular pages
 
-While the share of pages with at least one tracker is similar across popularity tiers (94.41% of the top 10k pages vs. 91.6% of all pages in March 2026), popular pages contain substantially more tracking (26.79 vs. 8.67 tracking domains and 171 vs. 41 tracking requests per page with tracking). Between 2021 and 2026, tracking density increased on popular pages but remained stable across all pages. The independent variables are the snapshot and the popularity tier; the dependent variables are the share of pages with tracking and the tracking domains and requests per page. Reported in Sections 5.1–5.2, Figures 1, 2, 4, 5, and 6; reproduced by [Experiment 1](#experiment-1-figure-1-pages-with-tracking), [2](#experiment-2-figure-2-tracking-requests-per-blocklist), [4](#experiment-4-figure-4-pages-with-tracking-per-tier), [5](#experiment-5-figure-5-pages-with-tracking-per-blocklist-and-tier), and [6](#experiment-6-figure-6-tracking-density-per-tier).
+The share of pages with at least one tracker is higher for popular pages than for the long tail of the web (94.41% of the top 10k pages vs. 91.6% of all pages in March 2026). Popular pages contain substantially more tracking (26.79 vs. 8.67 tracking domains and 171 vs. 41 tracking requests per page with tracking). Between 2021 and 2026, tracking density increased on popular pages but remained stable across all pages.  Reported in Sections 5.1–5.2, Figures 1, 2, 4, 5, and 6; reproduced by [Experiment 1](#experiment-1-figure-1-pages-with-tracking), [2](#experiment-2-figure-2-tracking-requests-per-blocklist), [4](#experiment-4-figure-4-pages-with-tracking-per-tier), [5](#experiment-5-figure-5-pages-with-tracking-per-blocklist-and-tier), and [6](#experiment-6-figure-6-tracking-density-per-tier).
 
 #### Main Result 2: Identifier cookies confirm the gap
 
@@ -183,11 +183,11 @@ A blocklist-independent measurement based on identifier cookies shows the same g
 
 #### Main Result 3: Representative sampling strategies
 
-Samples of the top 100k pages overestimate tracking density by a factor of 2.4 based on blocklists and 2.9 based on identifier cookies, whereas uniform random samples and weighted stratified samples reproduce all four metrics of the full dataset within their 95% intervals. The independent variable is the sampling strategy; the dependent variables are the four tracking metrics. Reported in Section 5.4, Table 4; reproduced by [Experiment 8](#experiment-8-table-4-sampling-strategies).
+Samples of the top 100k pages overestimate tracking density by a factor of 2.4 based on blocklists and 2.9 based on identifier cookies, whereas uniform random samples and weighted stratified samples reproduce all four metrics of the full dataset within their 95% intervals. Reported in Section 5.4, Table 4; reproduced by [Experiment 8](#experiment-8-table-4-sampling-strategies).
 
 #### Main Result 4: Blocklist rule usage differs across tiers
 
-The long tail exercises a much larger share of blocklist rules than popular pages (e.g., EasyPrivacy: 5.39% on the top 10k pages vs. 21.9% in the long tail), and EasyPrivacy and Disconnect capture considerably more rules beyond popular pages than WhoTracksMe. Reported in Sections 5.1.3 and 6.1, Figures 3 and 7, Table 5; reproduced by [Experiment 3](#experiment-3-figure-3-number-of-rules-per-blocklist), [9](#experiment-9-figure-7-matched-rules-per-blocklist-and-tier), and [10](#experiment-10-table-5-matched-rules-per-tier).
+The long tail exercises a much larger share of blocklist rules than popular pages (e.g., EasyPrivacy: 5.39% on the top 10k pages vs. 21.9% in the long tail), and EasyPrivacy and Disconnect capture considerably more rules beyond popular pages than WhoTracksMe. Reported in Sections 5.1.3 and 6.1, Figures 3 and 7, Table 5. Reproduced by [Experiment 9](#experiment-9-figure-7-matched-rules-per-blocklist-and-tier) and [10](#experiment-10-table-5-matched-rules-per-tier).
 
 #### Main Result 5: Blocklists miss different trackers in each segment
 
