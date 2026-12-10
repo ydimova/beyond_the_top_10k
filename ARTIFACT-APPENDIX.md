@@ -128,26 +128,6 @@ cd beyond_the_top_10k
 docker build -t beyond-the-top-10k .
 ```
 
-The image contains no credentials. All commands of the artifact are run in the container with `./docker.sh`, which mounts `key.json` read-only and `downloads/` from the repository folder (so that the one-time download is kept between runs and the files belong to your user), and builds the image if it does not exist yet. For example:
-
-```bash
-./docker.sh python test_environment.py
-./docker.sh python run.py all
-```
-
-`./docker.sh` without a command opens a shell in the container. The commands below are given with `./docker.sh`; without Docker, run them without this prefix in the activated virtual environment.
-
-**Without Docker** Install the Python packages in a virtual environment and set the credentials:
-
-```bash
-git clone https://github.com/ydimova/beyond_the_top_10k
-cd beyond_the_top_10k
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-export GOOGLE_APPLICATION_CREDENTIALS=$PWD/key.json
-export GOOGLE_CLOUD_PROJECT=tracking-atlas-review
-```
 
 ### Testing the Environment
 
@@ -216,6 +196,17 @@ All experiments are run with `run.py` from the root of the repository, in the Do
 ```
 
 Expected output: a list of 10 downloads with their data volume (724.7 GB in total), and after confirmation `Done. All data is in downloads/`. Running the script again skips existing files and processes no data (`Total data to process: 0.0 GB`). All experiments below then run on these local files.
+
+#### Run all experiments
+- Time: 1 human-minute + about 30 compute-seconds.
+
+After the download, all experiments can be run at once. This only reads the downloaded and included files and processes no data in BigQuery:
+
+```bash
+./docker.sh python run.py all 
+```
+
+Expected result: the outputs of Experiments 1–13 below, in this order, each preceded by a header such as `===== Figure 1: pages with tracking =====`; `tee` also saves them in `results.txt` for comparison with the expected values. Each experiment can also be run on its own, as described below; `./docker.sh python run.py list` lists the available experiments.
 
 #### Experiment 1: Figure 1 (pages with tracking)
 - Time: 2 human-minutes + a few compute-seconds.
