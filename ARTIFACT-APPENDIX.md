@@ -120,7 +120,7 @@ The artifact can be run with Docker (recommended) or in a Python virtual environ
 
 **Credentials.** Artifact reviewers use the service-account key provided on HotCRP, which belongs to our project `tracking-atlas-review`; queries are billed to us and limited to 3 TiB per day. Save the key as `key.json` in the root of the repository (it is excluded from git and from the Docker image).
 
-**With Docker** Clone the repository and build the image:
+**Docker** Clone the repository and build the image:
 
 ```bash
 git clone https://github.com/ydimova/beyond_the_top_10k
@@ -206,7 +206,7 @@ After the download, all experiments can be run at once. This only reads the down
 ./docker.sh python run.py all 
 ```
 
-Expected result: the outputs of Experiments 1–13 below, in this order, each preceded by a header such as `===== Figure 1: pages with tracking =====`; `tee` also saves them in `results.txt` for comparison with the expected values. Each experiment can also be run on its own, as described below; `./docker.sh python run.py list` lists the available experiments.
+Each experiment can also be run on its own, as described below; `./docker.sh python run.py list` lists the available experiments.
 
 #### Experiment 1: Figure 1 (pages with tracking)
 - Time: 2 human-minutes + a few compute-seconds.
