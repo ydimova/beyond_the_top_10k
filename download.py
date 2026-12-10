@@ -30,13 +30,32 @@ PER_PAGE_QUERY = (f"SELECT page, stratum, rank, has_tracking, n_tracking_domains
 MAX_BYTES_BILLED = 250 * 10**9
 
 
+MAPPING_FILE = os.path.join(ROOT, "domain-entities-mapping.csv")
+MAPPING_PLACEHOLDER = "__DOMAIN_ENTITY_MAPPING__"
+
+
+def sql_string(value):
+    return "'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'"
+
+
+def mapping_literal():
+    """Contents of domain-entities-mapping.csv as a list of SQL structs (used by the Table 7 query)."""
+    with open(MAPPING_FILE) as f:
+        rows = list(csv.DictReader(f))
+    return ",\n    ".join(f"STRUCT({sql_string(r['domain'])} AS domain, {sql_string(r['entity'])} AS entity)"
+                          for r in rows)
+
+
 def jobs():
     """(name, sql, output file) for every download."""
     out = []
     for f in sorted(os.listdir(QUERIES)):
         if f.endswith(".sql"):
             name = f[:-4]
-            out.append((name, open(os.path.join(QUERIES, f)).read(), os.path.join(DOWNLOADS, f"{name}.csv")))
+            sql = open(os.path.join(QUERIES, f)).read()
+            if MAPPING_PLACEHOLDER in sql:
+                sql = sql.replace(MAPPING_PLACEHOLDER, mapping_literal())
+            out.append((name, sql, os.path.join(DOWNLOADS, f"{name}.csv")))
     out.append(("per_page_metrics_2026_03_01", PER_PAGE_QUERY, PER_PAGE_FILE))
     return out
 

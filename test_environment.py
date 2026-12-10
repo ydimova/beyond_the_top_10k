@@ -37,7 +37,8 @@ def files():
               for l in ("easylist", "easyprivacy", "whotracksme", "disconnect") for d in ("2021_03_01", "2026_03_01")]
     needed += [os.path.join("domains mapping", "domains sheet results.csv"),
                os.path.join("domains mapping", "blocklist coverage.csv"),
-               os.path.join("survey", "coding sheet results.csv")]
+               os.path.join("survey", "coding sheet results.csv"),
+               "domain-entities-mapping.csv"]
     missing = [f for f in needed if not os.path.exists(os.path.join(ROOT, f))]
     if missing:
         raise FileNotFoundError(", ".join(missing))

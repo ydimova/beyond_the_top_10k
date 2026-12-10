@@ -13,7 +13,7 @@ Yana Dimova, Iskander Sanchez-Rola, Tom Van Goethem, and Wouter Joosen. Beyond t
 
 Our paper measures online tracking on more than 11 million pages from HTTP Archive between 2021 and 2026, using four blocklists (EasyList, EasyPrivacy, Disconnect, and WhoTracksMe), and compares popular pages with the long tail of the web. This artifact consists of:
 
-1. **A public BigQuery dataset** (`bamboo-chariot-267911.tracking_atlas_public`) with all tracking requests detected by the four blocklists (table `tracking_requests`, 8.9 billion rows, 21 quarterly snapshots from March 2021 to March 2026), per-page metrics for March 2026 including identifier cookies (`per_page_metrics_2026_03_01`), and .
+1. **A public BigQuery dataset** (`bamboo-chariot-267911.tracking_atlas_public`) with all tracking requests detected by the four blocklists (table `tracking_requests`, 8.9 billion rows, 21 quarterly snapshots from March 2021 to March 2026), and per-page metrics for March 2026 including identifier cookies (`per_page_metrics_2026_03_01`).
 2. **Queries and scripts** that reproduce every figure and table of the paper's results from this dataset, in two steps: `download.py` runs the queries in `queries/` once and stores their results locally, and `run.py` computes all figures and tables from these local files.
 3. **The coding sheets and codebooks** of our two manual analyses: the survey of 116 papers (Section 2, `survey/`) and the classification of the 200 most prevalent unmatched domains (Section 6.2, `domains mapping/`).
 4. **The mapping of tracking domains to entities** (`domain-entities-mapping.csv`).
@@ -159,7 +159,7 @@ The script checks that the Python packages can be imported, that the local data 
 
 ```
 [ OK ] Python packages: numpy 2.3.3, pyarrow 22.0.0, google-cloud-bigquery 3.38.0
-[ OK ] Local data files: 11 files
+[ OK ] Local data files: 12 files
 [ OK ] Google Cloud credentials: artifact-reviewer@tracking-atlas-review.iam.gserviceaccount.com, billing project tracking-atlas-review
 [ OK ] Access to the public dataset: dry run of Table 3 query: 0.32 GB
 [ OK ] Running a query: query ran in project tracking-atlas-review, 21 snapshots found in tracking_requests
@@ -357,7 +357,7 @@ Expected result: 62 tracker-centric and 15 mixed-use domains on popular pages an
 - Time: 2 human-minutes + a few compute-seconds.
 - Data processed during the download: 132.6 GB.
 
-Maps tracking requests to entities and computes the reach of the 100 most prevalent entities per tier in March 2026.
+Maps tracking requests to entities using the included mapping (`domain-entities-mapping.csv`, based on Disconnect and WhoTracksMe; `download.py` inserts it into the query) and computes the reach of the 100 most prevalent entities per tier in March 2026.
 
 ```bash
 ./docker.sh python run.py table7

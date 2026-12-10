@@ -5,7 +5,10 @@
 -- per tier; `python run.py table7` prints the top 10 (Table 7) and the overlap (Figure 8).
 -- As in the paper, entity reach counts desktop root pages with a CrUX rank, divided by all pages with
 -- tracking in the tier (for "all pages", this includes about 5k pages without a rank).
-WITH pages AS (
+WITH mapping AS (
+  SELECT domain, entity FROM UNNEST([__DOMAIN_ENTITY_MAPPING__])
+),
+pages AS (
   SELECT DISTINCT page, rank
   FROM `httparchive.crawl.pages`
   WHERE date = '2026-03-01' AND client = 'desktop' AND is_root_page
@@ -32,7 +35,7 @@ tracked_pages AS (
 entity_pages AS (
   SELECT tier, m.entity, COUNT(DISTINCT page) AS pages
   FROM tiers
-  JOIN `bamboo-chariot-267911.tracking_atlas_public.domain_entity_mapping` m USING (domain)
+  JOIN mapping m USING (domain)
   GROUP BY tier, m.entity
 )
 SELECT
